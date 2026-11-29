@@ -16,8 +16,8 @@
 
 ## 📖 I'm currently learn and enthusiast
 
-* 📡 Network Engineering - TCP/IP, VLAN, STP, DHCP, DNS, QoS, OSPF, MPLS, IS-IS, BGP, Firewall, Proxy Manager, Tunneling
-* 🛜 Project Experience - Internet Gateway, CDN Cache, CG-NAT, BNG, MPLS Network, Route-Reflector, VPN, DWDM Multiplexing
+* 📡 Network Engineering - TCP/IP, VLAN, STP, DHCP, DNS, QoS, VPN, OSPF, MPLS, ISIS, BGP, Firewall, Proxy, Tunnel
+* 🛜 Project Experience - Internet Gateway, CDN Cache, CG-NAT, BNG, DWDM, MPLS Network, Route-Reflector
 * ☁️ Cloud Engineering - AWS, Proxmox, Linux Container, KVM, Docker, Podman
 * 🤖 IoT Embedded System - ESP32, ESP8266, Sensor, Actuator, RS-232, RS-485, MQTT Protocol
 * 🔐 Cyber Security - Penetration Testing, Network Security, Web Security, System Harderning
@@ -27,7 +27,6 @@
 
 | Project | Description | Category | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- | :--- |
-| Prototype OCR in Finance | Invoice and expense receipt tracking system | AI Engineering | Python, FastAPI, PostgreSQL, React, OCR Tesseract, Docker | [Code](https://github.com/anggrdwjy/Prototype-AI-OCR-Finance) |
 | Multiple IP Scanning | Advance IP scanning for IPv4 + IPv6 in lab or local network only | Network Engineering | Python | [Code](https://github.com/anggrdwjy/Multiple-IPScanning) |
 | UDP Traffic Generator | One-way UDP Traffic Generator for IPv4 + IPv6 | Network Engineering | Python | [Code](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
 | hostmand | Hostname Manager for terminal server | Network Engineering | Bash | [Code](https://github.com/anggrdwjy/Hostname-Manager) |
