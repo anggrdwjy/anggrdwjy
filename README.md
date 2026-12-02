@@ -13,7 +13,7 @@
 * 💼 Work with MRTG, Cacti Weathermap, Cisco, Huawei, Juniper, Mikrotik, Fortinet, and Others
 * 🏅 MTCNA and MTCRE Certified
 * 💙 Loving Linux, Bash, Python, IP and OSPF Routing
-* 🦭 FOSS (Free Open-source Software) enthusiast
+* 🦭 FOSS Enthusiast (Free and Open-source Software) 
 
 ## 📖 I'm currently learn and enthusiast
 
