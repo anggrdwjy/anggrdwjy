@@ -35,6 +35,7 @@
 
 | Library | Description | Category | Language | Repository |
 | :--- | :--- | :--- | :--- | :--- |
+| PNETLAB on Proxmox VE | Setup network LAB on Proxmox with domain and ishare2 | EN | [Learn](https://github.com/anggrdwjy/Library-PNETLAB) |
 | Build Own Hybrid Cloud | Build Hybrid Cloud on Premise | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-Own-HybridCloud) |
 | Fail2ban for Proxmox VE | Fail2ban for Proxmox VE Login, SSH | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-Fail2ban-ProxmoxVE) |
 | MikroTik CHR on VPS | Implementation MikroTik on VPS Proxmox | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-MikrotikCHR-VPS) |
