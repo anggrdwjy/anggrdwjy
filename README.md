@@ -28,10 +28,10 @@
 
 | Project | Description | Category | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- | :--- |
-| Multiple IP Scanning | Advance IP scanning for IPv4 + IPv6 in lab or local network only | Network Engineering | Python | [Code](https://github.com/anggrdwjy/Multiple-IPScanning) |
-| UDP Traffic Generator | One-way UDP Traffic Generator for IPv4 + IPv6 | Network Engineering | Python | [Code](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
-| hostmand | Hostname Manager for Terminal Server | Network Engineering | Bash | [Code](https://github.com/anggrdwjy/Hostname-Manager) |
-| netconfd | Automation Network Configuration Backup All in Inventory Devices | Network Engineering | Bash | [Code](https://github.com/anggrdwjy/Network-Config-AutoBackup) |
+| Multiple IP Scanning | Advance IP Scanning with MAC Learn for IPv4 and IPv6 | Network Engineering | Python | [Code](https://github.com/anggrdwjy/Multiple-IPScanning) |
+| UDP Traffic Generator | One-way UDP Traffic Generator for target IPv4 and IPv6 | Network Engineering | Python | [Code](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
+| hostmand | Hostname Manager for manage all devices in your network environment | Network Engineering | Bash | [Code](https://github.com/anggrdwjy/Hostname-Manager) |
+| netconfd | Automation Network Configuration Backup Multiple Vendors - Cisco, Juniper, Huawei, MikroTik, Aruba, Fortinet | Network Engineering | Bash | [Code](https://github.com/anggrdwjy/Network-Config-AutoBackup) |
 
 ## 📚 Nice to Learn
 
