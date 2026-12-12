@@ -38,7 +38,7 @@
 | Library | Description | Category | Language | Repository |
 | :--- | :--- | :--- | :--- | :--- |
 | Build Cloudinit Proxmox VE | How to build VM from cloud images, study case ubuntu 26.04 | Professional | EN | [Learn](https://github.com/anggrdwjy/Proxmox-Cloudinit) |
-| PNETLAB on Proxmox VE | Setup network LAB on Proxmox with integration domain and ishare2 for image devices | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-PNETLAB) |
-| Build Own Hybrid Cloud | Build Hybrid Cloud on Premise | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-Own-HybridCloud) |
-| Fail2ban for Proxmox VE | Fail2ban for Proxmox VE Login, SSH | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-Fail2ban-ProxmoxVE) |
-| MikroTik CHR on VPS | Implementation MikroTik on VPS Proxmox | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-MikrotikCHR-VPS) |
+| PNETLAB on Proxmox VE | How to setup network LAB (PNETLAB) on Proxmox with integration domain and ishare2 for image devices | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-PNETLAB) |
+| Build Own Hybrid Cloud | How to build Hybrid Cloud on Premise from Open-source software | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-Own-HybridCloud) |
+| Fail2ban for Proxmox VE | How to Integration Fail2ban for Security Proxmox VE | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-Fail2ban-ProxmoxVE) |
+| MikroTik CHR on VPS | How to build MikroTik CHR on VPS Proxmox | Professional | EN | [Learn](https://github.com/anggrdwjy/Library-MikrotikCHR-VPS) |
