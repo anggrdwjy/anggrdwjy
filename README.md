@@ -1,5 +1,5 @@
 <p align="center"><img src="githubme.gif" width="300"></p>
-<h3 align="center"> Hola there, I'm Anggarda 👨🏻‍🚀
+<h3 align="center"> Hola there, I'm Anggarda
 
 <p align="center">
   <a href="https://github.com/anggrdwjy"><img src="https://img.shields.io/github/followers/anggrdwjy?style=social" alt="GitHub followers"></a>
