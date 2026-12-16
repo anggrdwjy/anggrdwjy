@@ -7,30 +7,30 @@
   <img src="https://img.shields.io/badge/MTCRE-Certified-FF6A00?style=flat-square&logo=mikrotik&logoColor=white" alt="MTCRE">
 </p>
 
-## About me
+## About Me
 
 * Network Engineer since 2014 - Now focused MPLS domain
-* Work with Multivendor - Cisco, Huawei, Juniper, Mikrotik, Fortinet and Others
+* Work with Multivendor - MRTG, Cacti, Zabbix, Cisco, Huawei, Juniper, Mikrotik, Fortinet and Others
 * MTCNA and MTCRE Certified
 * Loving Linux, Bash, Python, IP and OSPF Routing
 * FOSS Enthusiast (Free and Open-source Software) 
 
 ## Currently Learn and Enthusiast
 
-* Network Engineering - IPv4, IPv6, VLAN 802.1Q, LACP, RSTP, DHCP, DNS, QOS, ACL, OSPF, ISIS, BGP, RR, MPLS, LDP, VRF, VPLS
-* Cloud Engineering - VMWare, Proxmox, Sangfor HCI, LXC, KVM, Cloud-Images, Docker, Podman
+* Network Engineering - IPv4/IPv6, VLAN 802.1Q, LACP/LAG, RSTP, IPOE/PPPOE, DHCP, DNS/DoH, QOS, ACL, OSPFv2, ISIS, iBGP/eBGP, Route-Reflector, MPLS, LDP, TE, VRF, VPLS
+* Cloud Engineering - VMWare, Proxmox, Sangfor HCI, Linux Container, KVM, Cloud-Images, Docker, Podman
 * IoT Embedded System - ESP32, ESP8266, Arduino, ARM Architecture, MQTTx Protocol, ModBus, Tasmota, NodeRed
 * Cyber Security - Penetration Testing, Network Security, Web Security, System Harderning
 * AI Engineering - Python, API, Router, Automation Workflow, LLM, vLLM, Agentic AI, Huggingface, Tokenizer
 
 ## Mini Project
 
-| Project | Description | Tech Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| Multiple IP Scanning | Advance IP Scanning for IPv4 and IPv6 | Python | [Code](https://github.com/anggrdwjy/Multiple-IPScanning) |
-| UDP Traffic Generator | One-way UDP traffic generator, target IPv4 and IPv6 | Python | [Code](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
-| hostmand | Hostname manager for manage inventory all devices network environment | Bash | [Code](https://github.com/anggrdwjy/Hostname-Manager) |
-| netconfd | Automation network configuration backup multiple vendors - Cisco, Juniper, Huawei, MikroTik, Aruba, Fortinet | Bash | [Code](https://github.com/anggrdwjy/Network-Config-AutoBackup) |
+| Project | Description | Repository |
+| :--- | :--- | :--- | 
+| Multiple IP Scanning | Advance IP Scanning for IPv4 and IPv6 | [Code](https://github.com/anggrdwjy/Multiple-IPScanning) |
+| UDP Traffic Generator | One-way UDP traffic generator, target IPv4 and IPv6 | [Code](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
+| hostmand | Hostname manager for manage inventory all devices network environment | [Code](https://github.com/anggrdwjy/Hostname-Manager) |
+| netconfd | Automation network configuration backup multiple vendors - Cisco, Juniper, Huawei, MikroTik, Aruba, Fortinet | [Code](https://github.com/anggrdwjy/Network-Config-AutoBackup) |
 
 ## Nice to Learn
 
