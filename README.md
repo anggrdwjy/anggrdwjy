@@ -1,5 +1,5 @@
 <p align="center"><img src="githubme.gif" width="300"></p>
-<h3 align="center"> Hola there, I'm Anggarda
+<h3 align="center"> Hola There, I'm Anggarda
 
 <p align="center">
   <a href="https://github.com/anggrdwjy"><img src="https://img.shields.io/github/followers/anggrdwjy?style=social" alt="GitHub followers"></a>
@@ -9,19 +9,19 @@
 
 ## About Me
 
-* Network Engineer since 2014 - Now focused MPLS domain
-* Work with Multivendor - MRTG, Cacti, Zabbix, Cisco, Huawei, Juniper, Mikrotik, Fortinet and Others
+* Network Engineer Since 2014 - Now Focused MPLS Domain
+* Work with Multivendor - MRTG, Cacti, Zabbix, Cisco, Huawei, Juniper, Mikrotik, Fortinet, H3C and Others
 * MTCNA and MTCRE Certified
 * Loving Linux, Bash, Python, IP and OSPF Routing
 * FOSS Enthusiast (Free and Open-source Software) 
 
 ## Currently Learn and Enthusiast
 
-* Network Engineering - IPv4/IPv6, VLAN 802.1Q, LACP/LAG, RSTP, IPOE/PPPOE, DHCP, DNS/DoH, QOS, ACL, OSPFv2, ISIS, iBGP/eBGP, Route-Reflector, MPLS, LDP, TE, VRF, VPLS
+* Network Engineering - IPv4/IPv6, VLAN 802.1Q, LACP/LAG, RSTP, IPOE/PPPOE, DHCP, DNS/DoH, QoS, ACL, OSPFv2, ISIS, iBGP/eBGP, Route-Reflector, MPLS, LDP, Traffic-Engineering, VRF, VPLS
 * Cloud Engineering - VMWare, Proxmox, Sangfor HCI, Linux Container, KVM, Cloud-Images, Docker, Podman
-* IoT Embedded System - ESP32, ESP8266, Arduino, ARM Architecture, MQTTx Protocol, ModBus, Tasmota, NodeRed
+* IoT Embedded System - ESP32, ESP8266, Arduino, ARM Architecture, MQTTx Protocol, ModBus, Tasmota
 * Cyber Security - Penetration Testing, Network Security, Web Security, System Harderning
-* AI Engineering - Python, API, Router, Automation Workflow, LLM, vLLM, Agentic AI, Huggingface, Tokenizer
+* AI Engineering - Python, FastAPI, Router, Automation Workflow, LLM (Deepsek/Qwen/Gemma), vLLM (LLama, Ollama), Agentic AI, Huggingface, Tokenizer
 
 ## Mini Project
 
