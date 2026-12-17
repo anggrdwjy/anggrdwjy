@@ -19,7 +19,7 @@
 
 * Network Engineering - IPv4/IPv6, VLAN 802.1q, LACP/LAG, STP/RSTP, IPoE/PPPoE, DHCP, DNS/DoH, QoS, ACL, OSPFv2/OSPFv3, IS-IS, iBGP/eBGP, Route-Reflector, MPLS, LDP, RSVP, Traffic-Engineering, VRF, VPLS, L2VPN, Firewall, NAT, SNMP
 * Cloud Engineering - VMWare, Hyper-V, Proxmox, Sangfor HCI, Linux Container, KVM, Cloud-Images, Docker, Podman
-* IoT Embedded System - ESP32, ESP8266, Arduino, Raspberry Pi/Orange Pi, MQTTx Protocol, ModBus, RS-232, Tasmota
+* IoT Embedded System - ESP32, ESP8266, Arduino, Raspberry Pi/Orange Pi, MQTTx Protocol, ModBus, RS-232, Tasmota. C/C++
 * Cyber Security - Penetration Testing, Network Security, Web Security, System Harderning
 * AI Engineering - Python, FastAPI, Automation Workflow, LLM (Deepseek/Qwen/Gemma), vLLM (LLama, Ollama), Agentic AI, Huggingface, OpenWeb-UI
 
