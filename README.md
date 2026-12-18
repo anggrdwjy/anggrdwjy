@@ -20,7 +20,7 @@
 * Network Engineering - IPv4/IPv6, VLAN 802.1q, LACP/LAG, STP/RSTP, IPoE/PPPoE, EOIP/PPTP/SSTP, DHCP/Option62, DNS/DoH, QoS, ACL, OSPFv2/OSPFv3, IS-IS, iBGP/eBGP, Route-Reflector, MPLS, MPLS-TE, LDP, RSVP, VRF, VPLS, L2VPN, Firewall, NAT, SNMP
 * Cloud Engineering - VMWare, Hyper-V, Proxmox, Linux Container (LXC/LXD), KVM, Cloud-Images, Docker, Podman
 * IoT Embedded System - ESP32, ESP8266, Arduino, Raspberry Pi/Orange Pi, MQTTx Protocol, ModBus, RS-232, Tasmota, C/C++
-* Cyber Security - Metasploit, Shodan, Google Dorking, NMAP Script Engine, Nessus, Burp Suite, John the Ripper, Hashcat, OWASP Top 10, Linpeas/Winpeas, Anti-Forensic, Clear Logs, Proxy Chains/TOR, MITM, Packet Injection, MAC Spoofing, Fail2ban, Lynis, Security Onion
+* Cyber Security - Metasploit, Shodan, Google Dorking, NMAP Script Engine, Nessus, BurpSuite, John the Ripper, Hashcat, OWASP, Linpeas/Winpeas, Anti-Forensic, Clear Logs, Proxy Chains, MITM, Packet Injection, MAC Spoofing, Fail2ban, Lynis, Security Onion
 * AI Engineering - Python, FastAPI, Automation Workflow, LLM (Deepseek/Qwen/Gemma), vLLM (LLama, Ollama), Agentic AI, Huggingface, OpenWeb-UI
 
 ## Mini Project
