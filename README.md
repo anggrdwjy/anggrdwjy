@@ -23,7 +23,7 @@
 * Cyber Security - Metasploit, Shodan, Google Dorking, NMAP Script Engine, Nessus, BurpSuite, John the Ripper, Hashcat, OWASP, Linpeas/Winpeas, Anti-Forensic, Clear Logs, Proxy Chains, MITM, Packet Injection, MAC Spoofing, Fail2ban, Lynis, Security Onion
 * AI Engineering - Python, FastAPI, Automation Workflow, LLM (Deepseek/Qwen/Gemma), vLLM (LLama, Ollama), Agentic AI, Huggingface, OpenWeb-UI
 
-## Mini Project & Experiment
+## Mini Project & Experimental
 
 | Project | Description | Repository |
 | :--- | :--- | :--- | 
