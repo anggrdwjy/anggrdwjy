@@ -23,14 +23,15 @@
 * Cyber Security - Metasploit, Shodan, Google Dorking, NMAP Script Engine, Nessus, BurpSuite, John the Ripper, Hashcat, OWASP, Linpeas/Winpeas, Anti-Forensic, Clear Logs, Proxy Chains, MITM, Packet Injection, MAC Spoofing, Fail2ban, Lynis, Security Onion
 * AI Engineering - Python, FastAPI, Automation Workflow, LLM (Deepseek/Qwen/Gemma), vLLM (LLama, Ollama), Agentic AI, Huggingface, OpenWeb-UI
 
-## Mini Project
+## Mini Project & Experiment
 
 | Project | Description | Repository |
 | :--- | :--- | :--- | 
-| Multiple IP Scanning | Advance IP Scanning for IPv4 and IPv6 | [Code](https://github.com/anggrdwjy/Multiple-IPScanning) |
-| UDP Traffic Generator | One-way UDP traffic generator, target IPv4 and IPv6 | [Code](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
-| hostmand | Hostname manager for manage inventory all devices network environment | [Code](https://github.com/anggrdwjy/Hostname-Manager) |
-| netconfd | Automation network configuration backup multiple vendors - Cisco, Juniper, Huawei, MikroTik, Aruba, Fortinet | [Code](https://github.com/anggrdwjy/Network-Config-AutoBackup) |
+| PureDarwin 2026 | Experiment Running PureDarwin 2026.12.1 on Proxmox VE | [Repo](https://github.com/anggrdwjy/Experiment-PureDarwin-2026.12.1) |
+| Multiple IP Scanning | Advance IP Scanning for IPv4 and IPv6 | [Repo](https://github.com/anggrdwjy/Multiple-IPScanning) |
+| UDP Traffic Generator | One-way UDP traffic generator, target IPv4 and IPv6 | [Repo](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
+| hostmand | Hostname manager for manage inventory all devices network environment | [Repo](https://github.com/anggrdwjy/Hostname-Manager) |
+| netconfd | Automation network configuration backup multiple vendors - Cisco, Juniper, Huawei, MikroTik, Aruba, Fortinet | [Repo](https://github.com/anggrdwjy/Network-Config-AutoBackup) |
 
 ## Nice to Learn
 
