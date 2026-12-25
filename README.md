@@ -37,7 +37,7 @@
 
 | Library | Description | Repository |
 | :--- | :--- | :--- |
-| AI Engineer for Networking | How to AI Engineer to Network Operations | [Learn](https://github.com/anggrdwjy/Library-AI-Engineer-For-Networking) |
+| AI Engineer for Networking | How to AI Engineer work within Network Operations | [Learn](https://github.com/anggrdwjy/Library-AI-Engineer-For-Networking) |
 | Build Cloudinit Proxmox VE | How to build VM from cloud images, study case ubuntu server 26.04 | [Learn](https://github.com/anggrdwjy/Proxmox-Cloudinit) |
 | PNETLAB on Proxmox VE | How to setup network LAB (PNETLAB) on Proxmox VE, integration tunnel-domain cloudflare and ishare2 for image devices | [Learn](https://github.com/anggrdwjy/Library-PNETLAB) |
 | Build Own Hybrid Cloud | How to build own hybrid cloud on premise from open-source software | [Learn](https://github.com/anggrdwjy/Library-Own-HybridCloud) |
