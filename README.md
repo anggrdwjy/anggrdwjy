@@ -27,7 +27,7 @@
 
 | Project | Description | Repository |
 | :--- | :--- | :--- | 
-| PureDarwin 2026 | Experiment Running PureDarwin 2026.12 (XNU Kernel)  on Proxmox VE | [Link](https://github.com/anggrdwjy/Experiment-PureDarwin-2026.12) |
+| PureDarwin 2026 | Experiment PureDarwin 2026.12 (XNU Kernel) running on Proxmox VE | [Link](https://github.com/anggrdwjy/Experiment-PureDarwin-2026.12) |
 | Multiple IP Scanning | Advance IP Scanning for IPv4 and IPv6 | [Link](https://github.com/anggrdwjy/Multiple-IPScanning) |
 | UDP Traffic Generator | One-way UDP traffic generator, target IPv4 and IPv6 | [Link](https://github.com/anggrdwjy/UDP-Traffic-Generator) |
 | hostmand | Hostname manager for manage inventory all devices network environment | [Link](https://github.com/anggrdwjy/Hostname-Manager) |
@@ -37,9 +37,9 @@
 
 | Library | Description | Repository |
 | :--- | :--- | :--- |
-| AI Engineer for Networking | How to AI Engineer work within Network Operations | [Learn](https://github.com/anggrdwjy/Library-AI-Engineer-For-Networking) |
+| AI Engineer for Networking | How to AI Engineer work within Core Network Operations | [Learn](https://github.com/anggrdwjy/Library-AI-Engineer-For-Networking) |
 | Build Cloudinit Proxmox VE | How to build VM from cloud images, study case ubuntu server 26.04 | [Learn](https://github.com/anggrdwjy/Proxmox-Cloudinit) |
 | PNETLAB on Proxmox VE | How to setup network LAB (PNETLAB) on Proxmox VE, integration tunnel-domain cloudflare and ishare2 for image devices | [Learn](https://github.com/anggrdwjy/Library-PNETLAB) |
-| Build Own Hybrid Cloud | How to build own hybrid cloud on premise from open-source software | [Learn](https://github.com/anggrdwjy/Library-Own-HybridCloud) |
+| Build Own Hybrid Cloud | How to build own hybrid cloud on premise from free open-source software | [Learn](https://github.com/anggrdwjy/Library-Own-HybridCloud) |
 | Fail2ban for Proxmox VE | How to integration Fail2ban for security login & ssh Proxmox VE | [Learn](https://github.com/anggrdwjy/Library-Fail2ban-ProxmoxVE) |
 | MikroTik CHR on VPS Proxmox VE | How to build MikroTik CHR x86 on VPS Proxmox VE based | [Learn](https://github.com/anggrdwjy/Library-MikrotikCHR-VPS) |
